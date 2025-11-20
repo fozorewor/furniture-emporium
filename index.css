@@ -1,0 +1,24 @@
+p {
+    background-color: whitesmoke;
+}
+
+article { 
+    background-color: white ;
+    width: 70%;
+}
+
+button { 
+    background-color: rgb(113, 220, 113); font-size: x-large;
+    height: 80%; width: 100%;
+}
+
+price-info {
+    font-size: 100%; background-color: greenyellow;
+}
+
+.price {
+    color: green; font-size: xx-large;
+}
+
+header { background-color: whitesmoke;
+}
